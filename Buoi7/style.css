@@ -1,0 +1,36 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-size: 1rem;
+    font-weight: normal;
+}
+
+html,
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+div {
+    /* background-color: aqua; */
+}
+
+h2 {
+    text-align: center;
+}
+
+p {
+    font-size: 17px;
+}

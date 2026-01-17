@@ -1,0 +1,27 @@
+/* div p:nth-child(3) {
+    color: violet;
+}
+
+body>p {
+    color: red;
+}
+
+body>p:nth-of-type(1) {
+    color: yellow;
+} */
+
+/* 10 + 10000 + 100 */
+.text-aqua,
+#text-red {
+    color: aqua !important;
+}
+
+/* 10 + 10000 */
+.text-yellow {
+    color: yellow !important;
+}
+
+/* 10 */
+.text-green {
+    color: green;
+}

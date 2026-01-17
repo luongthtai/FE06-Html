@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buổi 1: Giới thiệu về HTML</title>
+    <meta name="description" content="Đây à buổi 2 của khóa học frontend">
+
+    <!-- 
+        comment nhanh: ctrl + /
+        lưu file: ctrl + S
+    -->
+
+    <!-- 
+        3 khai khái niệm cốt lõi trong Html:
+            + Thẻ (tag): là những chỉ dẫn được đặt trong dấu ngoặc nhọn <>
+                Chúng thường đi theo cặp: 
+                    thẻ mở: <tên_thẻ>
+                    thẻ đóng: </tên_thẻ>
+                    thẻ rỗng: chỉ có mỗi thẻ mở
+                Ví dụ: cặp thẻ: <title></title>, <head></head>, ....
+                    chỉ có thẻ mở: <meta>, <br>, <hr>, ...
+            + Phần tử (element): là tập hợp của thẻ mở, nội dung bên trong và thẻ đóng.
+                Ví dụ: <title>Buổi 1: Giới thiệu về HTML</title>
+                Lưu ý: thẻ rỗng nó cũng là 1 phần tử (element)
+            + Thuộc tính (attribute): cũng cấp thông tin bổ sung cho 1 phần tử.
+                Luôn đặt ở trong thẻ mở và thường có dạng tên_thuộc_tính="giá trị"
+    -->
+
+    <!-- 
+        Những thẻ HTML cơ bản:
+            Loại thẻ về văn bản:
+                Thẻ tiêu đề (Heading): <h1> đến <h6>
+                    Lưu ý: 1 trong 1 trang thì chỉ có duy nhất 1 thẻ h1 (logo, tên công ty)
+                Thẻ văn bản (Paragraph): <p>
+                Thẻ định dạng nội tuyến:
+                    <b>: (bold): dùng để in đậm chữ
+                    <strong>: dùng để in đậm, nhấn mạnh 1 nội dung quan trọng
+                    <i>: (italic) dùng đẻ in nghiên chữ
+                    <em>: (emphasis) dùng để in nghiêng, nhấn mạnh 1 nội dung quan trọng
+                    <u>: (underline) dùng để gạch chân chữ
+                Thẻ ngắt dòng <br> và thẻ tạo đường line <hr>
+            Loại thẻ về danh sách:
+                Danh sách không có thứ tự:
+                    <ul>: (Unordered list): Bao bọc toàn bộ danh sách
+                    <li>: (list item): tạo từng nội dung trong danh sách
+                Danh sách có thứ tự:
+                    <ol>: (Ordered list): Bao bọc toàn bộ danh sách
+                    <li>: (list item): tạo từ nội dung trong danh sách
+            Thẻ liên kết và thẻ hình ảnh:
+                Thẻ liên kết: <a> (anchor) 
+                    Thuộc tính:
+                        href: (Hypertext reference): nó là cái địa chỉ (url) mà các bạn muốn liên kết 
+                        target: _self: (mặc định) ghi đè lên hiện tại
+                                _blank: mở liên kết sang 1 tab mới
+                Thẻ hình ảnh: <img> (image)
+                    Thuộc tính:
+                        scr: (source): nó sẽ là cái địa chỉ hình ảnh các bạn muốn liên kết tới
+                        alt: (alternative text): văn bản thay thế
+    -->
+
+</head>
+
+<body>
+    <h1>Frontend</h1>
+    <h2>Frontend</h2>
+    <h3>Frontend</h3>
+    <h4>Frontend</h4>
+    <h5>Frontend</h5>
+    <h6>Frontend</h6>
+
+    <p>Khóa</p>
+    <p><strong>Lorem</strong> ipsum dolor sit, <i>amet</i> <u>consectetur</u> adipisicing <b>elit</b>.
+        <em>Asperiores</em>,
+        rerum!
+    </p>
+    <b>HTML CSS</b>
+    <b>Bold</b>
+
+    <hr>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat, incidunt similique quisquam possimus repellat
+        iste! Beatae fugit autem dignissimos vero libero. Ab expedita, consectetur assumenda magnam hic beatae doloribus
+        sint? <br> Consectetur, esse eum quaerat delectus nulla harum fugit magni neque consequuntur voluptatum eaque ex
+        minima magnam praesentium incidunt? <br> Labore, voluptatum magnam perspiciatis officiis voluptatibus similique
+        eveniet harum, vitae tempore distinctio maiores ipsum dolor ad eligendi, sapiente assumenda. Soluta nemo commodi
+        enim ducimus ad atque porro modi facilis vitae ipsum provident blanditiis, voluptas laborum corporis suscipit
+        quisquam placeat consequuntur molestias fugit ut amet eos officia? Cumque voluptatum perspiciatis eos rem eum?
+    </p>
+    <hr>
+
+    <ul>
+        <li>
+            Danh sách
+            <ul>
+                <li>html</li>
+                <li>css</li>
+                <li>javascript</li>
+                <li>Reactjs
+
+                    <ul>
+                        <li></li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+        <li>Tất cả học viên của trung tâm đều được "Đồng hành trên từng dòng code"</li>
+    </ul>
+
+    <ol>
+        <li>Đừng lo lắng vì bạn bị mất gốc, đừng lo lắng vì tư duy của mình chưa tốt</li>
+        <li>Tất cả học viên của trung tâm đều được "Đồng hành trên từng dòng code"</li>
+    </ol>
+    <hr>
+    <a href="about.html">About page</a>
+    <a href="client/user/profile.html" target="_blank">Profile page</a>
+    <img src="images/natures12345677.jpg" alt="hình ảnh thiên nhiên">
+</body>
+
+</html>

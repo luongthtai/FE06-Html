@@ -1,0 +1,44 @@
+/* * {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#pos {
+    position: fixed;
+}
+
+.text {
+    position: sticky;
+    top: 0;
+    background-color: white;
+} */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+}
+
+.alert-container {
+    background-color: #fff3cd;
+    position: relative;
+}
+
+.btn-close {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    cursor: pointer;
+}

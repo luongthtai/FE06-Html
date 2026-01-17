@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buổi 2: Table và Form trong Html</title>
+</head>
+
+<body>
+    <!-- <table border="1" cellspacing="0">
+        <caption>Danh sách học viên khóa Web 06</caption>
+        <thead>
+            <tr>
+                <th colspan="2">Lý lịch</th>
+            </tr>
+            <tr>
+                <th>STT</th>
+                <th>Họ và Tên</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="3">1</td>
+                <td>Lương Thế Tài</td>
+            </tr>
+            <tr>
+                <td>Phạm Huy</td>
+            </tr>
+            <tr>
+                <td>Lương Thế Tài</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Phạm Huy</td>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Lương Thế Tài</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Phạm Huy</td>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Lương Thế Tài</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Phạm Huy</td>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Lương Thế Tài</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Phạm Huy</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th>Tổng</th>
+                <th>Tên</th>
+            </tr>
+        </tfoot>
+    </table> -->
+
+    <form>
+        <label for="email">Email</label>
+        <input type="text" name="email" id="email" />
+        <input type="password" name="password">
+        <br>
+        <input type="radio" name="gender" id="man">
+        <label for="man">Nam</label>
+
+        <input type="radio" name="gender" id="">
+        <span>Nữ</span>
+
+        <input type="radio" name="gender" id="">
+        <span>Khác</span>
+
+        <br>
+        <p>Sở thích của bạn là gì?</p>
+
+        <input type="checkbox" name="" id="soccer">
+        <label for="soccer">Đá bóng</label>
+
+        <input type="checkbox" name="" id="">
+        <span>Ca hát</span>
+
+        <input type="checkbox" name="" id="">
+        <span>Múa lửa</span>
+
+        <input type="checkbox" name="" id="">
+        <span>Chơi game</span>
+        <br>
+        <p>Bạn bao nhiêu tuổi?</p>
+
+        <input type="number" name="age" min="0" max="80" id="">
+        <br>
+        <label for="des">Giới thiệu một chút về bản thân bạn?</label>
+        <br>
+        <textarea name="" id="des"></textarea>
+        <br>
+        <!-- ==== Tên tỉnh thành ==== -->
+        <label for="lang">Ngôn ngữ</label>
+        <select name="lang" id="lang">
+            <option hidden>---- Tên tỉnh thành ----</option>
+            <option value="vi">Tiếng Việt</option>
+            <option value="en">Tiếng Anh</option>
+        </select>
+        <br>
+        <br>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+
+</html>

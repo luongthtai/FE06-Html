@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buổi 8: Flexbox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- 
+    1. Yêu cầu giao diện (HTML)
+    Học viên tạo cấu trúc gồm:
+    Một thẻ Header chứa <h1>LOGO</h1> và 3 (Hyper link) Menu.
+    Một thẻ Main chứa 2 phần: Sidebar (Thanh bên) và Content (Nội dung chính).
+    Trong Content có 4 cái Card (Hộp nội dung). (4 section và background cho từng section)
+
+    2. Yêu cầu kỹ thuật (CSS)
+    Phần A: Flex Container (Thẻ cha)
+    Header:
+    Sử dụng Flexbox để đưa Logo sang trái và nhóm Menu sang phải.
+    Căn giữa tất cả các phần tử trong Header theo chiều dọc.
+
+    Main:
+    Dùng Flexbox để Sidebar và Content nằm hàng ngang.
+
+    Content (Gallery):
+    Cho phép các Card tự động xuống dòng khi không đủ chỗ. flex-wrap
+    Tạo khoảng cách giữa các Card là 20px. gap
+    Căn chỉnh "các hàng" card sao cho chúng "dính sát vào nhau" ở "giữa vùng Content"
+
+    Phần B: Flex Item (Thẻ con)
+    Sidebar & Content:
+    Sidebar: Có kích thước cơ sở (flex-basis) là 200px, không được co lại.
+
+    Content: Phải tự động chiếm lấy toàn bộ phần diện tích còn lại của màn hình.
+
+    Gallery Cards:
+    Mỗi Card có kích thước cơ sở là 250px.
+    Các Card phải có khả năng tự giãn to ra để lấp đầy hàng nếu còn dư chỗ.
+
+    Đặc biệt (Tư duy):
+    Sử dụng order để đưa cái Card thứ 4 lên vị trí đầu tiên trong danh sách hiển thị.
+    Trong hàng đầu tiên, hãy chọn riêng Card thứ 2 và ép nó tự căn xuống phía dưới đáy của hàng đó.
+-->
+
+<body>
+    <header>
+        <h1>LOGO</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#">Hypere Link 1</a></li>
+                <li><a href="#">Hypere Link 2</a></li>
+                <li><a href="#">Hypere Link 3</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <aside id="sidebar">Sidebar</aside>
+        <div id="content">
+            <section>Card 1</section>
+            <section>Card 2</section>
+            <section>Card 3</section>
+            <section>Card 4</section>
+        </div>
+    </main>
+    <!-- <header>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div>
+            <p>Vi</p>
+        </div>
+
+        <div>
+            <p>Vi</p>
+        </div>
+
+        <div>
+            <p>Vi</p>
+        </div>
+    </header> -->
+
+    <!-- <div style="height: 500px;background: aqua;display: flex;justify-content: center;align-items: center;">
+        <div style="width: 50px;height: 50px;background: red;"></div>
+    </div> -->
+
+    <!-- <div class="container">
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+    </div> -->
+</body>
+
+</html>

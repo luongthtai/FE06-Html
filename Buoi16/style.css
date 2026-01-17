@@ -1,0 +1,111 @@
+/* * {
+    margin: 0;
+    box-sizing: border-box;
+} */
+
+/* --ten-bien: gia-tri; */
+/* :root {
+    --brand-color: #f00;
+    --font-sm: 10px;
+    --font-md: 14px;
+}
+
+@media (max-width: 400px) {
+    :root {
+        --brand-color: #0f0;
+        --font-sm: 8px;
+        --font-md: 12px;
+    }
+}
+
+.first {
+    font-size: var(--font-sm);
+}
+
+.first .basic {
+    --rounded-sm: 8px;
+
+    color: var(--brand-color);
+    border: 1px solid var(--brand-color);
+    border-radius: var(--rounded-sm);
+
+    width: calc(100% - 50px);
+}
+
+.secon {
+    font-size: var(--font-md);
+}
+
+.secon .standard {
+    color: var(--brand-color);
+}
+
+.teri .premium {
+    color: var(--brand-color);
+}
+
+.hight-light {
+    font-size: var(--font-sm);
+    background-color: var(--brand-color);
+    border-radius: var(--rounded-sm);
+}
+
+aside {
+    height: 300px;
+    background-color: #0f0;
+    position: absolute;
+    top: 0;
+    right: 0;
+} */
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --sidebar-width: 200px;
+    --layout-height: 300px;
+}
+
+/* 
+aside {
+    width: var(--sidebar-width);
+    height: var(--layout-height);
+    background-color: aqua;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+main {
+    height: var(--layout-height);
+    background-color: red;
+
+    width: calc(100% - var(--sidebar-width));
+    margin-left: var(--sidebar-width);
+} */
+
+/* main {
+    background-color: #f00;
+    width: calc(100% - var(--sidebar-width));
+    height: 300px;
+    margin-left: calc(10px + var(--sidebar-width));
+}
+
+aside {
+    background-color: #0ff;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: var(--sidebar-width);
+
+    height: 300px;
+} */
+
+main {
+    width: clamp(400px, 80%, 600px);
+    /* so sánh 400px và 90% -> giá trị nào nhỏ hơn -> dùng giá trị đó */
+    height: 300px;
+    background-color: #0ff;
+}

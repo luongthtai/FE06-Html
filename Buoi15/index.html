@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buổi 15: Hiệu ứng</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- 
+    Cú pháp transition
+        transition: property duration timing-function delay;
+        transition-property: ;
+        transition-duration: ;
+
+     - property: xác định "thuộc tính" css nào sẽ được áp dụng transition (all)
+     - duration: thời gian chuyển động s(second), ms(milisecond)
+     - timing-function: tốc độ chuyển động
+        + linear (đều)
+        + ease (mặc định)
+        + ease-in (chậm -> nhanh)
+        + ease-out (nhanh -> chậm)
+        + ease-in-out 
+        + cubic-bezier(x1, y1, x2, y2)
+    - delay: độ trễ trước khi bắt đầu transition. Đơn vị s(second), ms(milisecond)
+-->
+
+<!-- 
+    Cú pháp transform:
+        transform: function(value);
+        - Các hàm 2D:
+            + translate(X, Y): dùng để di chuyển phần tử theo trục X và Y
+            + translateX(): dùng để di chuyển phần tử theo trục X 
+            + translateY(): dùng để di chuyển phần tử theo trục Y
+        Lưu ý: Giá trị dương: sang phải (X), xuống dưới (Y)
+               Giá trị âm: sáng trái (X), lên trên (Y)
+            
+            + scale(): dùng để phóng to hoặc thu nhỏ phần tử (1 = 100%)
+            + skew(X, Y): dùng để nghiêng phần tử (deg)
+        - Các hàm 3D:
+            rotate(): xoay phần tử theo trục không gian
+-->
+
+<!-- 
+    Bài tập nhỏ:
+    <button>Click</button> 
+        khi hover vào button:
+        + Chạy sang phải 20px chạy xuống dưới 30px -> OK
+        + phóng to ra 20% -> OK
+        + color đổi sang màu đỏ -> OK
+        + Chuyển động mượt trong vòng 3 giây và nó sẽ chạy "nhanh -> chậm "-> OK
+-->
+
+<!-- 
+    animation: là kỹ thuật tạo chuyển động tự động, 
+        lặp lại theo thời gian mà không cần tương tác của người dùng.
+
+        Cú pháp: 
+            animation: animation-name duration timing-function iteration-count direction fill-mode;
+                + animation-name: Tên animation cần áp dụng.
+                + duration: thời gian chạy của animation.
+                + timing-function: tốc động chuyển động của animation.
+                + delay: dộ trễ trước khi chạy animation.
+                + iteration-count: số lần lặp của animation. (infinite, 1, 2, ...)
+                + direction: hướng chạy của animation 
+                    - normal (default)
+                    - reverse
+                    - alternate
+                    - alternate-reverse
+                + fill-mode: quyết định phần tử trông như thế nào trước khi animation chạy và sau khi kết thúc.
+                    - none: 
+                    - forwards: sau khi animation kết thúc -> giữ nguyên trạng thái ở keyframe cuối.
+                    - backwards: trước khi animation bắt đầu thì phần tử đã áp dụng style của keyframe đầu.
+                    - both: áp dụng style keyframe đầu trước khi chạy, giữ style keyframe cuối sau kết thúc
+-->
+
+<!-- 
+    display:
+        - block: chiếm nguyên 1 dòng (p, heading, form, div, section, article, header, ....)
+            + width, height, margin, padding -> OK
+        - inline: chiếm chiều dài bằng content (span, a, b, i, u, ....)
+            + width, height, margin (top, bottom -> 0 được áp dụng), padding (top -> 0 được áp dụng)
+        - inline-block: kết hợp của inline và block
+-->
+
+<body>
+    <div class="layer">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Altja_j%C3%B5gi_Lahemaal.jpg" alt="imagess">
+    </div>
+</body>
+
+</html>

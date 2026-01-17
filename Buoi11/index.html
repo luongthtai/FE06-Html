@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buổi 11: Grid Css</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- 
+    Bài tập: Smart product gallery
+    Tạo danh sách gồm 8 thẻ Card sản phẩm nằm trong 1 container 
+
+    Yêu cầu: 
+        - Sử dụng grid-template-columns kết hợp với hàm repeat và minmax(tối_thiểu, tối_đa). (min-width; max-width; min-height; max-height)
+        - Mỗi cột phải có chiều rộng tối thiểu là 250px và tối đa là 1fr. Hệ thống phải tự nhảy dòng khi màn hình co lại. // repeat(auto-fit, minmax(250px, 1fr))
+        - Thiết lập khoảng cách giữa các hàng là 30px và giữa các cột là 20px bằng thuộc tính gap.
+        - Căn chỉnh: * Cho Container có min-height: 100vh.
+        - Căn chỉnh sao cho toàn bộ hệ thống lưới các Card luôn nằm ở chính giữa chiều dọc của Container.
+-->
+
+<!-- 
+    min-width: giá trị width tối thiểu.(giá_trị_width -> dương_vô_cùng)
+    max-width: giá trị width tối đa. (0 -> giá_trị_width)
+-->
+
+<body>
+    <!-- <div class="container">
+        <p>1</p>
+        <p>2</p>
+        <p>3</p>
+        <p>4</p>
+        <p>5</p>
+        <p>6</p>
+    </div> -->
+
+    <div class="ctn">
+        <span>1</span>
+        <span>2</span>
+        <span>3</span>
+        <span>4</span>
+        <span>5</span>
+    </div>
+</body>
+
+</html>
