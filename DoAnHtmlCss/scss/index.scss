@@ -1,0 +1,39 @@
+@use "variable" as v;
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    font-family: v.$font-family;
+}
+
+#header {
+    &>div:nth-of-type(1) {
+        color: white;
+        background-color: v.$violet;
+
+        padding: 14px 0;
+
+        display: grid;
+        grid-template-columns: 1fr 1170px 1fr;
+
+        .header_infor {
+            grid-column-start: 2;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            &--left {
+                display: flex;
+                gap: 48px;
+
+                font-weight: 600;
+            }
+        }
+    }
+
+    .header_nav {}
+}

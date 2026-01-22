@@ -1,0 +1,29 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  font-family: "Josefin Sans", sans-serif;
+}
+
+#header > div:nth-of-type(1) {
+  color: white;
+  background-color: #7E33E0;
+  padding: 14px 0;
+  display: grid;
+  grid-template-columns: 1fr 1170px 1fr;
+}
+#header > div:nth-of-type(1) .header_infor {
+  grid-column-start: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#header > div:nth-of-type(1) .header_infor--left {
+  display: flex;
+  gap: 48px;
+  font-weight: 600;
+}
+
+/*# sourceMappingURL=index.css.map */
