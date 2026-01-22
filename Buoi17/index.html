@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buổi 17: Sass/scss</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<!-- 
+    SASS (Syntactically awesome stylesheets) là một css preprocessor - ngôn ngữ mở rộng của css
+    sass/scss -> compile sang css
+
+    Cú pháp compile: sass --watch ten_file_scss ten_file_css
+
+    - Biến trong Scss:
+        Cú pháp: $tên_biến: giá_trị;
+    - Nesting (Lồng selector)
+    - @import: gom tất cả các file lại cùng 1 file -> nó tiện nhưng nguy hiểm trong dự án lớn (trùng tên biến, code thừa, đụng code, ...)
+    - @use: tách biệt từng file ra. Mỗi file là mỗi module khác nhau 
+
+    - @mixin và @include
+-->
+
+<body>
+    <div class="top">
+        <h1>Tiêu đề chính</h1>
+        <p>Tiêu đề phụ <span>2</span></p>
+    </div>
+
+    <div class="bottom">
+        <h1>Tiêu đề chính</h1>
+        <p>Tiêu đề phụ <span>3</span></p>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,33 @@
+@use "variable" as v;
+@use "mixins" as mx;
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.top {
+    font-size: v.$text-sm;
+    @include mx.flex-center();
+
+    p {
+        color: red;
+
+        span {
+            font-weight: 600;
+        }
+    }
+}
+
+.bottom {
+    font-size: 20px;
+    @include mx.flex-center(column);
+
+    p {
+        color: green;
+
+        span {
+            font-weight: 600;
+        }
+    }
+}
